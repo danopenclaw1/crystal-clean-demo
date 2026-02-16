@@ -1,2 +1,3 @@
-# crystal-clean-demo
-Demo contact form for Crystal Clean Air Ducts lead response automation
+# Crystal Clean Air Ducts Demo
+
+Live demo of AI-powered lead response automation for air duct cleaning services.
